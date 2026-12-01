@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 1)სახელის ჩვენება
+    - შექმენი input და p ელემენტი.
+    - მომხმარებელმა შეიყვანოს სახელი.
+    - change ივენთის გამოყენებით, პარაგრაფში გამოიტანე შეყვანილი სახელი. -->
+    <input type="text" id="inp1">
+    <p id="par1"></p>
+
+    <!-- 2)ასაკის ჩვენება
+    - შექმენი რიცხვის შესაყვანი input.
+    - როდესაც მომხმარებელი შეცვლის ასაკს, პარაგრაფში გამოიტანე:
+    - შენი ასაკია: 15 (მაგალითად). -->
+    <input type="number" id="inp2">
+    <p id="par2"></p>
+
+    <!-- 3)ტექსტის ზომის შეცვლა
+    - შექმენი input type="range".
+    - მინიმალური მნიშვნელობა იყოს 10, მაქსიმალური 50.
+    - change ივენთის გამოყენებით შეცვალე პარაგრაფის fontSize არჩეული ზომის მიხედვით. -->
+    <input type="range" id="inp3" min="10" max="50">
+    <p id="par3">Hello</p>
+
+    <!-- 4) პაროლის ჩვენება
+    - შექმენი input type="password" და Checkbox.
+    - Checkbox-ის მონიშვნისას პაროლის ველი გახდეს text.
+    - მონიშვნის მოხსნისას ისევ გახდეს password. -->
+    <input type="password" id="inp4">
+    <label><input type="checkbox" id="pass">show</label>
+    <br><br><br>
+
+    <!-- 5)შექმენი select, რომელშიც იქნება 4 ფერი.
+    შექმენი პარაგრაფი.
+    არჩეული ფერის მიხედვით შეცვალე პარაგრაფის ტექსტის ფერი. -->
+    <select id="colors">
+        <option value="black">black</option>
+        <option value="white">white</option>
+        <option value="red">red</option>
+        <option value="blue">blue</option>
+    </select>
+    <p id="par4">Hello world!</p>
+
+    <!-- 6)შექმენი Checkbox და პარაგრაფი.
+    Checkbox-ის მონიშვნისას პარაგრაფი დაიმალოს.
+    მონიშვნის მოხსნისას ისევ გამოჩნდეს. -->
+    <input type="checkbox" id="box">
+    <p id="par5">Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+    <br><br>
+
+    <!-- 7)ქულების არჩევა
+    - შექმენი select, სადაც იქნება ქულები 1-დან 10-მდე.
+    - არჩევის შეცვლისას პარაგრაფში გამოიტანე:
+    - შენი შეფასებაა: 8. -->
+    <select id="sel2">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+    </select>
+    <p id="par6"></p>
+    <br><br>
+
+    <!-- 8)კალკულატორი
+    - შექმენი ორი input type="number".
+    - ორივე input-ზე გამოიყენე change ივენთი.
+    - როდესაც რომელიმე რიცხვი შეიცვლება, პარაგრაფში გამოიტანე მათი ჯამი. -->
+    <input type="number" id="num1">
+    <input type="number" id="num2">
+    <p id="par7"></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
