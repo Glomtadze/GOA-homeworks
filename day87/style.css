@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: rgb(255, 122, 122);
+    background-image: url('bg-intro-mobile.png');
+    background-repeat: repeat;
+    background-position: top center;
+    display: flex;
+    justify-content: center;
+    padding: 88px 24px 68px;
+    color: white;
+    min-height: 100vh;
+}
+
+.main {
+    width: 100%;
+    max-width: 327px;
+    text-align: center;
+}
+
+.div1 h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.div1 p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 64px;
+}
+
+.div3 {
+    background-color: rgb(96, 85, 165);
+    color: white;
+    font-size: 15px;
+    padding: 18px 65px;
+    border-radius: 10px;
+    box-shadow: 0 8px 0 rgba(0, 0, 0, 0.15);
+    margin-bottom: 24px;
+}
+
+.form {
+    background-color: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 8px 0 rgba(0, 0, 0, 0.15);
+}
+
+.input {
+    margin-bottom: 16px;
+}
+
+.input-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 15px 19px;
+    border: 1px solid rgb(185, 182, 211);
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(62, 60, 73);
+}
+
+.submit {
+    width: 100%;
+    background-color: rgb(56, 204, 140);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.12);
+    margin-bottom: 12px;
+}
+
+.lastdiv {
+    color: rgb(185, 182, 211);
+    font-size: 11px;
+    padding: 0 15px;
+}
+.lastdiv a {
+    color: rgb(255, 122, 122);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+@media (min-width: 1440px) {
+    body {
+        background-image: url('bg-intro-desktop\ \(1\).png');
+        align-items: center;
+        padding: 40px 165px;
+    }
+
+    .main {
+        max-width: 1110px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 45px;
+        text-align: left;
+    }
+
+    .div1 {
+        max-width: 525px;
+    }
+
+    .div1 h1 {
+        font-size: 50px;
+        margin-bottom: 24px;
+    }
+
+    .div1 p {
+        margin-bottom: 0;
+    }
+
+    .div2 {
+        max-width: 540px;
+    }
+
+    .div3 {
+        text-align: center;
+        padding: 17px 24px;
+    }
+
+    .form {
+        padding: 40px;
+    }
+
+    .input {
+        margin-bottom: 20px;
+    }
+
+    .input-box input {
+        padding: 15px 32px;
+    }
+
+    .lastdiv {
+        text-align: center;
+        padding: 0;
+    }
+}

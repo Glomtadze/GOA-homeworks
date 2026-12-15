@@ -98,10 +98,10 @@ const phone = {
         return this.price
     },
     increasePrice: function () {
-        this.price = this.price + 100
+        return this.price = this.price + 100
     }
 }
-
+console.log(phone.increasePrice())
 // 7) შექმენი player ობიექტი:
 // name
 // team
