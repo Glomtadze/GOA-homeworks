@@ -20,8 +20,8 @@ for (let i = 0; i < score.length; i++) {
 // 3.
 const images = document.querySelectorAll("#img1, #img2, #img3, #img4")
 for (let i = 0; i < images.length; i++) {
-    images[i].style.width = "180px"
-    images[i].style.height = "180px"
+    images[i].style.width = "150px"
+    images[i].style.height = "150px"
     if (i % 2 === 0) {
         images[i].style.border = "2px solid red"
     }
@@ -82,17 +82,17 @@ const Par = document.querySelectorAll(".size")
 const small = document.querySelector("#small")
 const medium = document.querySelector("#medium")
 const large = document.querySelector("#large")
-function changeAllParagraphsSize(size) {
+function change(size) {
     for (let i = 0; i < Par.length; i++) {
         Par[i].style.fontSize = size
     }
 }
 small.addEventListener("click", (event) => {
-    changeAllParagraphsSize("small")
+    change("small")
 })
 medium.addEventListener("click", (event) => {
-    changeAllParagraphsSize("medium")
+    change("medium")
 })
 large.addEventListener("click", (event) => {
-    changeAllParagraphsSize("large")
+    change("large")
 })
