@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bitcount+Grid+Double:wght@100..900&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Michroma&family=Roboto+Slab:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    background-color: #3A4663;
+}
+
+.mainbackground {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    width: 540px;
+    height: 480px;
+    opacity: 1;
+    border-radius: 10px;
+    background-color: #242D44;
+    padding: 32px;
+}
+
+.whitebutton {
+    box-shadow: 0px -4px 0px 0px #B3A497 inset;
+    width: 101px;
+    height: 64px;
+    border-radius: 10px;
+    background-color: #EAE3DC;
+    font-family: 'League Spartan', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: -0.67px;
+    text-align: center;
+    color: #434A59;
+}
+
+.redbutton {
+    box-shadow: 0px -4px 0px 0px #93261A inset;
+    background-color: #D03F2F;
+    width: 227px;
+    height: 64px;
+    border-radius: 10px;
+    font-family: 'League Spartan', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: -0.67px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.bluebutton {
+    box-shadow: 0px -4px 0px 0px #414E73 inset;
+    background-color: #647198;
+    width: 101px;
+    height: 64px;
+    border-radius: 10px;
+    font-family: 'League Spartan', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: -0.67px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.resetbutton {
+    box-shadow: 0px -4px 0px 0px #414E73 inset;
+    background-color: #647198;
+    width: 227px;
+    height: 64px;
+    border-radius: 10px;
+    font-family: 'League Spartan', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: -0.67px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.whitebutton,
+.redbutton,
+.bluebutton,
+.resetbutton {
+    border: 0;
+}
+
+.bottom-buttons {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+.resultboxbackground {
+    width: 540px;
+    height: 128px;
+    border-radius: 10px;
+    background-color: #181F33;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 32px;
+}
+
+.resultboxtext {
+    font-family: League Spartan;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 100%;
+    letter-spacing: -0.93px;
+    text-align: right;
+    color: #ffffff;
+}
+
+.menu {
+    width: 533px;
+    height: 44px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.thememenu {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+h1 {
+    font-family: League Spartan;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: -0.53px;
+    text-align: center;
+    color: white;
+}
+
+h2 {
+    font-family: League Spartan;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    text-align: center;
+    color: white;
+}
+
+.themenumbers {
+    font-family: League Spartan;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    color: white;
+}
+
+.toggle {
+    width: 71px;
+    height: 26px;
+    top: 18px;
+    opacity: 1;
+    border-radius: 13px;
+    background-color: #242D44;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    margin-bottom: 28px;
+}
+
+.toggleball {
+    width: 16px;
+    height: 16px;
+    background-color: #D03F2F;
+    border-radius: 50%;
+}
+
+.toggleflex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.toggleflex2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.toggleflex3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+}
+
+.themetext {
+    margin-right: 26px;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 20px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+    body {
+        margin-top: 40px;
+        padding: 0 24px;
+    }
+
+    .main {
+        width: 100%;
+        max-width: 540px;
+    }
+
+    .menu,
+    .resultboxbackground,
+    .mainbackground {
+        width: 100%;
+    }
+
+    .mainbackground {
+        height: auto;
+        padding: 24px;
+        gap: 13px;
+    }
+
+    .whitebutton,
+    .bluebutton {
+        width: calc((100% - 39px) / 4);
+        height: 60px;
+        font-size: 32px;
+        flex-shrink: 0;
+    }
+
+    .bottom-buttons {
+        gap: 13px;
+    }
+
+    .resetbutton,
+    .redbutton {
+        width: calc(50% - 6.5px);
+        height: 60px;
+        font-size: 24px;
+        flex-shrink: 0;
+    }
+
+    .resultboxbackground {
+        height: 110px;
+        padding: 24px;
+    }
+
+    .resultboxtext {
+        font-size: 40px;
+    }
+
+    .menu {
+        height: auto;
+    }
+}
